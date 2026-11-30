@@ -1,0 +1,14 @@
+
+# Thesis: local-only material (not part of the published thesis)
+presentation/
+plot_codes/
+defence_prep/
+Informatieboekje_proefschriftspecialist.pdf
+
+# Cover renders (large generated variants; sources are generate_*.py)
+cover/final/
+cover/IMG_7010.jpg
+cover/book_cover_*.png
+cover/book_cover*.pdf
+cover/bookmark*.png
+cover/bookmark*.pdf

@@ -338,38 +338,8 @@ In this section, we present simulations to illustrate the practical behavior of 
 
 \begin{figure}[H]
 	\centering
-    \begin{subfigure}[t]{0.48\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{200_1.pdf}
-        \caption*{$n=200$}
-    \end{subfigure}
-    \hspace{-0.2cm}
-    \begin{subfigure}[t]{0.48\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{2000_1.pdf}
-        \caption*{$n=2000$}
-    \end{subfigure}
-	\\
-    \centering
-	\begin{subfigure}[t]{0.5\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{2000_zoom_1.pdf}
-		\caption*{Zoom for $n=2000$}
-    \end{subfigure}
-	\\
-	\vspace{0.2cm}
-    \begin{subfigure}[t]{0.48\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{2000_h.pdf}
-        \caption*{Histograms}
-    \end{subfigure}
-    \hspace{-0.3cm}
-    \begin{subfigure}[t]{0.52\linewidth}
-        \centering
-		\vspace*{-4.65cm}
-        \includegraphics[width=\linewidth]{2000_qq.pdf}
-        \caption*{QQ-plot}
-    \end{subfigure}
+    \includegraphics[width=\linewidth]{img/fig_3_1_top.pdf}\\[2pt]
+    \includegraphics[width=\linewidth]{img/fig_3_1_bottom.pdf}
 	\caption{\textit{Synthetic} setting 1: uncertainty for different sample sizes and analysis of normality at $x=1.5$, based on 300 draws from the posterior.}\label{fig: analysis normality}
 \end{figure}
 We consider three distinct settings. The first two are \textit{synthetic} settings where the true underlying distribution function \( F_0 \) is known. The first two simulation settings serve as valuable benchmarks for assessing the quality of our methodology. In particular, the first one verifies that the variance attained by the IIP coincides with the theoretical one that we derived in Theorem \ref{thm: BvM for F}. The second \textit{synthetic} setting compares the uncertainty quantification of our methodology to the bootstrap-based one derived in \cite{19}. The last simulation setting is a \textit{real-data} application involving the positions of stars in the Globular Cluster Messier 62. In the last case, the ground truth distribution of the stars is unknown. Also in this setting, we compare our methodology with the bootstrap of \cite{19}. 
@@ -383,41 +353,7 @@ In Figure \ref{fig: compare UQ}, we analyze six different settings where at $x=5
 In Figure \ref{fig:stars}, we apply the methodology to star position data from globular cluster Messier 62. Let \( \mathbf{Z} = (Z_{p_1}, Z_{p_2}, Z_{p_3}) \) represent a star's three-dimensional position, where only \( (Z_{p_1}, Z_{p_2}) \) are observed. Here, \( X = Z_{p_1}^2 + Z_{p_2}^2 + Z_{p_3}^2 \sim F_0 \), and \( Z = Z_{p_1}^2 + Z_{p_2}^2 \). Beyond serving as a compelling application of our methodology, this example highlights a few key conclusions. First of all, also for real data the IIE closely resembles the IIP. However, because in this case the true $\gamma$ is unknown, it is not immediately clear how the frequentist uncertainty quantification compares with the Bayesian one. From the work of \cite{19}, we know that bootstrap procedures work for Wicksell's problem, at least when the underlying truth is differentiable at $x$. We thus compared our methodology with the one proposed in \cite{19} and we observed that they behave very similarly with $1000$ or more samples. In Figure \ref{fig:stars} the reader can observe an instance with $n=1400$.
 \begin{figure}[H]
 	\centering
-    \begin{subfigure}[t]{0.52\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{gamma_055.pdf}
-        %\caption*{$\gamma=0.55$}
-    \end{subfigure}
-    \hspace{-0.8cm}
-    \begin{subfigure}[t]{0.52\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{gamma_06.pdf}
-        %\caption*{$\gamma=0.55$}
-    \end{subfigure}
-	\\
-    \begin{subfigure}[t]{0.52\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{gamma_065.pdf}
-        %\caption*{Histograms}
-    \end{subfigure}
-    \hspace{-0.8cm}
-    \begin{subfigure}[t]{0.52\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{gamma_07.pdf}
-        %\caption*{QQ-plot}
-    \end{subfigure}
-	\\
-    \begin{subfigure}[t]{0.52\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{gamma_08.pdf}
-        %\caption*{Histograms}
-    \end{subfigure}
-    \hspace{-0.8cm}
-    \begin{subfigure}[t]{0.52\linewidth}
-        \centering
-        \includegraphics[width=\linewidth]{gamma_15.pdf}
-        %\caption*{QQ-plot}
-    \end{subfigure}
+    \includegraphics[width=\linewidth]{img/fig_3_2_grid.pdf}
 	\caption{\textit{Synthetic} setting 2: comparison uncertainty quantification IIP and bootstrap method from \cite{19}.}\label{fig: compare UQ}
 \end{figure}
 \vspace{-1cm}
@@ -437,17 +373,7 @@ Bayesian CI width at $x = 5$ &   0.114 &  0.121   &   0.103  &   0.101  &   0.09
 \vspace{-0.5cm} 
 \begin{figure}[H]
     \centering
-	\begin{subfigure}{0.55\linewidth}
-        \includegraphics[width=\linewidth]{ngc2622_1400_projected_stars.pdf}
-    \end{subfigure}
-
-    \begin{subfigure}{0.51\linewidth}
-        \includegraphics[width=\linewidth]{1400_stars.pdf}
-    \end{subfigure}  
-	\hspace{-0.6cm}
-    \begin{subfigure}{0.515\linewidth}
-        \includegraphics[width=\linewidth]{CI_1400.pdf}
-    \end{subfigure}
+    \includegraphics[width=\linewidth]{img/fig_3_3_combined.pdf}
 
     \caption{\textit{Real-data} application: $n=1400$ projected star positions. On the left-hand side, the IIE from \cite{27} and the IIP with 300 posterior samples; on the right-hand side, a comparison between the $95\%$ bootstrap confidence set for the IIE from \cite{19} and the $95\%$ credible sets for the IIP.}
     \label{fig:stars}
@@ -600,7 +526,7 @@ In this section, we present simulations to illustrate the practical behavior of 
 \vspace{-0.4cm}
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.6\linewidth]{img_sim/comp.pdf}
+    \includegraphics[width=\linewidth]{img/fig_3_4_n200.pdf}
     \setlength{\belowcaptionskip}{-10pt}
     \vspace{-0.1cm}
     \caption{Comparison for $n=200$ isotonic estimator and bayesian Dirichlet-based estimator.}
@@ -611,17 +537,17 @@ In this section, we present simulations to illustrate the practical behavior of 
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}{0.55\textwidth}
-        \includegraphics[width=\linewidth]{img_sim/GCcomparison3(450 samples)foto.pdf}
+    \begin{subfigure}{\textwidth}
+        \includegraphics[width=\linewidth]{img/fig_3_5_top.pdf}
     \end{subfigure}
     \\
     \begin{subfigure}{0.51\textwidth}
-        \includegraphics[width=\linewidth]{img_sim/gc200.pdf}
+        \includegraphics[width=\linewidth]{img/fig_3_5_n112.pdf}
     \end{subfigure}
     \hspace{-0.6cm}
     \begin{subfigure}{0.51\textwidth}
-        \includegraphics[width=\linewidth]{img_sim/gc400.pdf}
-    \end{subfigure}    
+        \includegraphics[width=\linewidth]{img/fig_3_5_n450.pdf}
+    \end{subfigure}
     \caption{Comparison for $n=112$ and $n=450$ projected star positions between isotonic estimator and bayesian Dirichlet-based estimator.}
     \label{III.fig:stars}
 \end{figure}
@@ -629,34 +555,7 @@ In this section, we present simulations to illustrate the practical behavior of 
 
 \begin{figure}[H]
     \centering
-    \hspace{0.12cm}
-    \begin{subfigure}{0.51\textwidth}
-        \includegraphics[width=0.9\linewidth]{img_sim/200.pdf}
-    \end{subfigure}
-    \hspace{-0.7cm}
-    \begin{subfigure}{0.51\textwidth}
-        \includegraphics[width=0.93\linewidth]{img_sim/2000.pdf}
-    \end{subfigure}
-    \\
-    \hspace{0.05cm}
-    \begin{subfigure}{0.51\textwidth}
-        \includegraphics[width=0.89\linewidth]{img_sim/hist_200.pdf}
-    \end{subfigure}
-    \hspace{-0.6cm}
-    \begin{subfigure}{0.51\textwidth}
-        \includegraphics[width=0.89\linewidth]{img_sim/hist_1000.pdf}
-    \end{subfigure}
-    \\
-    \hspace{-0.4cm}
-    \begin{subfigure}{0.52\textwidth}
-        \includegraphics[width=\linewidth]{img_sim/qq_200.pdf}
-        \caption*{$n=200$}
-    \end{subfigure}
-    \hspace{-0.7cm}
-    \begin{subfigure}{0.52\textwidth}
-        \includegraphics[width=\linewidth]{img_sim/qq_1000.pdf}
-        \caption*{$n=1000$}
-    \end{subfigure}
+    \includegraphics[width=\linewidth]{img/fig_3_6_combined.pdf}
     \caption{Analysis normality.}
     \label{III.fig: analysis normality}
 \end{figure}

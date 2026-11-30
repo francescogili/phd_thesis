@@ -57,8 +57,8 @@ This estimator has the important properties of being monotone (see Figure \ref{f
 \begin{figure}[H]
   \vspace{-0.2cm}
   \centering
-  \includegraphics[width = 6cm]{img/density_new_page.jpg}
-  \includegraphics[width = 6cm]{img/estimator_new_page.jpg}
+  \includegraphics[width = 6cm]{img/fig_2_2_density.pdf}\hfill
+  \includegraphics[width = 6cm]{img/fig_2_2_estimator.pdf}
   \setlength{\abovecaptionskip}{-4pt}
   \setlength{\belowcaptionskip}{-8
   pt}
@@ -458,16 +458,16 @@ First, we consider an underlying distribution function $F^*$ of the squared radi
 
 \begin{figure}[ht]
   \centering
-  \includegraphics[width=6cm]{img/cdf_truth_page.jpg}
-  \includegraphics[width=5.75cm]{img/kernel_page.jpg}
+  \includegraphics[width=6cm]{img/fig_2_3_cdf_truth.pdf}
+  \includegraphics[width=5.75cm]{img/fig_2_3_kernel.pdf}
   \setlength{\belowcaptionskip}{-4pt}
   \setlength{\abovecaptionskip}{0pt}
   \caption{Left panel: underlying cdf $F^*$ with samples from $g$. Right panel: representation of covariance structure of the limiting Gaussian Process $\mathbb{Z}_x$.}\label{fig: 1}
 \end{figure}
 \begin{figure}[ht]
   \centering
-  \includegraphics[width=6.2cm]{img/samplepahts_page.jpg}\hspace{-0.5cm}
-  \includegraphics[width=6.2cm]{img/zoomsamplepahts_page.jpg}
+  \includegraphics[width=5.95cm]{img/fig_2_4_samplepaths.pdf}%
+  \includegraphics[width=5.95cm]{img/fig_2_4_zoom_samplepaths.pdf}
   \setlength{\belowcaptionskip}{-4pt}
   \setlength{\abovecaptionskip}{-4pt}
   \caption{Left panel: $200$ samples from limiting Gaussian Process $\mathbb{Z}_x$. Right panel: zoom in on $15$ samples paths, putting into evidence the interval $[2,3]$.}\label{fig: 2}
@@ -482,8 +482,8 @@ In order to simulate the distribution of $L_x$, we use the fact that such random
 \begin{figure}
    \vspace{-0.1cm} 
   \centering
-  \includegraphics[width=6cm]{img/ecdfvsnormal_page.jpg}\hspace{-0.3cm}
-  \includegraphics[width=6.5cm]{img/pvalues_page.jpg}
+  \includegraphics[width=6.4cm]{img/fig_2_5_ecdf.pdf}%
+  \includegraphics[width=6.4cm]{img/fig_2_5_pvalues_qq.pdf}
   \setlength{\belowcaptionskip}{-6pt}
   \setlength{\abovecaptionskip}{-4pt}
   \caption{Left panel: ecdf of limiting random variable $L_x$ compared to a suitably fitted normal. Right panel: qq-plot of $L_x$ compared to the fitted normal and p-values of the standard tests.}\label{fig: 3}
@@ -553,7 +553,7 @@ We will check that the perturbation $ F^*_{h_n}$ is well defined for:
 \begin{figure}
     \vspace{-0.1cm}
   \centering
-  \includegraphics[width = 8cm]{img/perturbation_page.jpg}
+  \includegraphics[width = 8cm]{img/fig_2_6_perturbation.pdf}
   \setlength{\belowcaptionskip}{-4pt}
   \caption{Visualization of $\int_{0}^{u} \chi_{{\scaleto{2,n}{4.5pt}}}(v-x)dv$ for $x=2$, $n=50$ and $\gamma_x = 0.52$, $\eta_n = 1/\sqrt{\log{n}}$.} \label{fig: perturbation}
 \end{figure}
@@ -889,7 +889,7 @@ In Figure \ref{img: scatter + tuckey}, the scatter plot reveals a strong positiv
     \vspace{-0.3cm} 
     \begin{minipage}[b]{0.45\textwidth} % Adjust the width as needed
         \centering
-        \includegraphics[width=6.4cm]{./img/cdf_truth.pdf}
+        \includegraphics[width=6.4cm]{img/fig_2_7_cdf_truth.pdf}
         \label{fig:image11}
     \end{minipage}
     \hfill
@@ -925,13 +925,13 @@ In Figure \ref{img: histograms}, we observe that the distributions of $\sqrt{n} 
     \vspace{-0.1cm} 
     \begin{minipage}[b]{0.45\textwidth} % Adjust the width as needed
         \centering
-        \includegraphics[width = 6.8cm]{img/estimators.pdf}
+        \includegraphics[width = 6.8cm]{img/fig_2_8_estimators.pdf}
         \label{fig:image1}
     \end{minipage}
     \hfill
     \begin{minipage}[b]{0.45\textwidth} % Adjust the width as needed
         \centering
-        \includegraphics[width = 4.3cm]{img/label_estimators.pdf}
+        \includegraphics[width = 4.3cm]{img/fig_2_8_label_estimators.pdf}
         \label{fig:image2}
     \end{minipage}
     \vspace{-0.6cm} % Adjust the value here to decrease the space
@@ -946,21 +946,21 @@ The values in Table \ref{tab: 1} were computed using varying sample size $n$ fro
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=6.5cm]{img/scatterplot1.pdf}
+    \includegraphics[width=6.5cm]{img/fig_2_9_scatter.pdf}
     \hspace{-0.8cm}
-    \includegraphics[width=6cm]{img/tukey1.pdf}
+    \includegraphics[width=6.5cm]{img/fig_2_9_tukey.pdf}
     \setlength{\belowcaptionskip}{-6pt}
     \caption{Scatter and Tukey mean-difference plots for $n=1000$ and $300$ repetitions of $\hat{V}_n$ and $V^{(\underline{x},\overline{x})}_n.$}\label{img: scatter + tuckey}
   \end{figure}
 \begin{figure}[H]
     \centering
     \vspace{-0.2cm}
-    \includegraphics[width=12.1cm]{img/title_histo.pdf}
+    \includegraphics[width=12.1cm]{img/fig_2_10_titles.pdf}
     \vspace{-0.05cm} 
     
     \begin{minipage}[b]{\linewidth}
       \centering
-      \includegraphics[width=12.1cm]{img/1000_3cropped1.pdf}
+      \includegraphics[width=12.1cm]{img/fig_2_10_histograms.pdf}
     \end{minipage}
   
   \end{figure}
@@ -968,13 +968,13 @@ The values in Table \ref{tab: 1} were computed using varying sample size $n$ fro
       \centering
       \begin{minipage}[b]{0.45\textwidth} % Adjust the width as needed
           \centering
-          \includegraphics[width=7.2cm]{img/W52cropped.pdf}
+          \includegraphics[width=7.2cm]{img/fig_2_10_W.pdf}
           %\caption{First image}\label{fig:image1}
       \end{minipage}
       \hspace{0.8cm}
       \begin{minipage}[b]{0.45\textwidth} % Adjust the width as needed
           \centering
-          \raisebox{2.5cm}{\includegraphics[width=4.2cm]{img/labelextracthisto.pdf}}
+          \raisebox{2.5cm}{\includegraphics[width=5.0cm]{img/fig_2_10_label.pdf}}
           %\caption{Second image}\label{fig:image2}
       \end{minipage}
       \caption{Based on $1000$ samples from $g$, centered and rescaled histograms based on $300$ repetitions, $V^{(\underline{x},\overline{x})}_n$ and their difference compared with respective limiting distributions $L_x$, $N(0,\sigma^2_{\underline{x},\overline{x}}) $ and $W$.}\label{img: histograms}

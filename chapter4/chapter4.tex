@@ -253,7 +253,7 @@ Using these properties, the limiting coverage $\pb(\tau/2 \le Z_B \le 1-\tau/2)$
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\textwidth]{ZB_cdf_and_inverse_with_identity.pdf}
+    \includegraphics[width=\textwidth]{img/fig_4_1_ZB_cdf_and_inverse.pdf}
     \caption{The Bayes--Chernoff distribution $Z_B$ and its inverse function $A^{-1}$, with the identity line for reference (the computations are based on 20000 gathered samples of $Z_B$).}
 	\label{img:ZB_cdf_and_inverse}
 \end{figure}
@@ -285,14 +285,14 @@ The reasons why we chose this set of distributions are two: on the one hand, for
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{resolvent_kernels_grid.pdf}
+    \includegraphics[width=\textwidth]{img/fig_4_2_resolvent_kernels.pdf}
     \caption{Resolvent of proposed kernels.}
 	\label{img:resolvent_kernels_grid}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{combined_deconvolution_plots_large_images.pdf}
+    \includegraphics[width=\textwidth]{img/fig_4_3_deconv_n200.pdf}
     \caption{Combined deconvolution plots for $n=200$. In green, we plot draws of \( \hat{F}_{\scriptscriptstyle{G}} \) based on prior draws from \( G \sim \operatorname{DP}(M \alpha) \) with $\alpha \sim \mathrm{Ga}(2,2)$ and prior precision $M =10$; in purple, draws from the isotonized posterior; in red, the average of these draws (approximating the posterior mean); in yellow, the (IIE); and in orange \( F_0 \).}
 	\label{img:deconvolution_plots}
 \end{figure}
@@ -300,7 +300,7 @@ The reasons why we chose this set of distributions are two: on the one hand, for
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{combined_deconvolution_plots_large_images_c.pdf}
+    \includegraphics[width=\textwidth]{img/fig_4_4_deconv_n200_calibrated.pdf}
     \caption{Combined deconvolution plots with calibrated uncertainty quantification for $n=200$. In green, we plot draws of \( \hat{F}_{\scriptscriptstyle{G}} \) based on prior draws from \( G \sim \operatorname{DP}(M \alpha) \) with $\alpha \sim \mathrm{Ga}(2,2)$ and prior precision $M =10$; in pink, the calibrated credible bands from the isotonized posterior; in red, the average of these draws (approximating the posterior mean); in yellow, the (IIE); and in orange \( F_0 \).}
 	\label{img:UQ}
 \end{figure}
